@@ -1,4 +1,4 @@
 My custom sidebar
-* Some link
+* Home Page
 * Another link
 * Yettanother Link
