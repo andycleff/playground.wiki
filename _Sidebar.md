@@ -1,4 +1,4 @@
 **Manual Links**
 
-Other Repo's and their Epics/Specs
+Related Repo Epics/Specs
 * [some link](http://www.google.com)
