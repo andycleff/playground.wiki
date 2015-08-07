@@ -1,5 +1,6 @@
 https://github.com/andycleff/playground/issues/1 for comment discussion thread.
-This document will be the definitive source of information on this epic.
+
+This wiki page will be the definitive source of information on this epic.
 
 #Epic Goal 
 As a user of GitHub's wiki, I can add an automatic table of contents to my document so that navigation is easier.
