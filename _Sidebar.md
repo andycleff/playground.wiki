@@ -1,4 +1,2 @@
-**Manual Links**
-
-Related Repo Epics/Specs
-* [some link](http://www.google.com)
+**Related Repo Epics/Specs**
+* [The SandBox Child Project](https://github.com/andycleff/sandbox/wiki)
