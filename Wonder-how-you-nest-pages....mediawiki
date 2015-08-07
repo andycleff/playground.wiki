@@ -7,3 +7,4 @@ Adding a table of contents
 
 {:toc max_level=3 }
 [[_TOC_]]
+MediaWiki __TOC__ 
